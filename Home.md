@@ -1,5 +1,8 @@
 # Cheshire
 
+# Sommaire
+* [Comparatif IA](https://github.com/Nickeroro/CHESHIRE/wiki/Comparatif-IA)
+
 ## Reading
 * ALICE Bot : http://www.alicebot.org
 * Pandora Bots : http://www.pandorabots.com
