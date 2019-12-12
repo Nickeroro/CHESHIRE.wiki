@@ -1,14 +1,14 @@
 # Cheshire project
 
 ## Sommaire
-* [Présentation] (https://github.com/Nickeroro/CHESHIRE/wiki/Présentation)
+* [Présentation](https://github.com/Nickeroro/CHESHIRE/wiki/Présentation)(https://github.com/Nickeroro/CHESHIRE/wiki/Présentation)
 * [Comparatif IA](https://github.com/Nickeroro/CHESHIRE/wiki/Comparatif-IA)
 
 ## Idées pour le contexte 
 
 - Faire un bot qui change d'humeur suivant le moment de la journée
 - Utiliser Wolfram alpha (API) 
-- Application pour découverte de l'ENSTA
+- Application pour découverte de ]l'ENSTA
 
 ## Bibliographie
 
