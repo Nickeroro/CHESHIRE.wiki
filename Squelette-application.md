@@ -1,3 +1,3 @@
 ### Squelette application 
 
-![Classes java](https://imgur.com/XqOOM2e)
+![Classes java](https://i.imgur.com/XqOOM2e.png)
