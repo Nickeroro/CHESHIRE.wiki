@@ -1,7 +1,7 @@
-# Application Android
-
 ![Classes java](https://i.imgur.com/MT4Ks9h.png)
 
+
+***
 ## Manifest.xml
 
 ```xml
@@ -33,7 +33,7 @@
 ```
 
 
-
+***
 ## User.java
 
 ```java
@@ -74,7 +74,7 @@ public class User implements IChatUser {
 ```
 
 
-
+***
 ## LanguageConfig.java (Language + Access Token)
 
 ```java
@@ -103,7 +103,7 @@ public class LanguageConfig {
 ```
 
 
-
+***
 ## MainActivity.java
 
 `OnCreate`: (Main de l'application)
@@ -208,7 +208,7 @@ public class LanguageConfig {
 ```
 
 
-
+***
 ## Layout of the app
 
 ```xml
