@@ -1,4 +1,7 @@
-### Présentation
+## Présentation
+***
+![](https://i.imgur.com/cRbgX0x.png)
+***
 
 Le projet initial a pour but la création d'un chatbot sous Android sans thème particulier. 
 
