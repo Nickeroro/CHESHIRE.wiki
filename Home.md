@@ -2,6 +2,7 @@
 
 ## Sommaire
 * [Présentation](https://github.com/Nickeroro/CHESHIRE/wiki/Présentation)
+* [Squelette application](https://github.com/Nickeroro/CHESHIRE/wiki/Squelette-application)
 * [Comparatif IA](https://github.com/Nickeroro/CHESHIRE/wiki/Comparatif-IA)
 
 ## Idées pour le contexte 
