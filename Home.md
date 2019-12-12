@@ -1,6 +1,7 @@
 # Cheshire project
 
 ## Sommaire
+* [Présentation] (https://github.com/Nickeroro/CHESHIRE/wiki/Présentation)
 * [Comparatif IA](https://github.com/Nickeroro/CHESHIRE/wiki/Comparatif-IA)
 
 ## Idées pour le contexte 
