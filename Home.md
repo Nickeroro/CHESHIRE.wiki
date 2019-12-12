@@ -2,9 +2,8 @@
 
 ## Sommaire
 * [Présentation](https://github.com/Nickeroro/CHESHIRE/wiki/Présentation)
-* [Application Android](https://github.com/Nickeroro/CHESHIRE/wiki/Application-android)
-* [Comparatif IA](https://github.com/Nickeroro/CHESHIRE/wiki/Comparatif-IA)
 * [Application Android](https://github.com/Nickeroro/CHESHIRE/wiki/Application-Android)
+* [Comparatif IA](https://github.com/Nickeroro/CHESHIRE/wiki/Comparatif-IA)
 
 ## Idées pour le contexte 
 
