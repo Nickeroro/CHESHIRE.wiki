@@ -6,7 +6,7 @@
 Le projet initial a pour but la création d'un chatbot sous Android sans thème particulier. 
 
 Nous avons d'abord implémenté les différentes parties de notre application. 
-C'est-à-dire une **partie Android** avec le squelette de l'application > Android et une **partie intelligence artificielle** géré par un NLP (Neural linguistic programming).
+C'est-à-dire une **partie Android** avec le squelette de l'application `Android` et une **partie intelligence artificielle** géré par un NLP (Neural linguistic programming) de Google `DialogFlow`.
 
 Ensuite, nous avons fusionné les parties afin d'obtenir notre application fonctionnelle.
 
