@@ -128,15 +128,16 @@ public class LanguageConfig {
 ```java
     private void initChatView() {
         int myId = 0;
-
-        Bitmap icon = BitmapFactory.decodeResource(getResources(), 
-                R.mipmap.ic_yeto_bot_round);
         String myName = "Moi";
         myAccount = new User(myId, myName, icon);
 
+
+        Bitmap icon = BitmapFactory.decodeResource(getResources(), 
+                R.mipmap.ic_yeto_bot_round);
         int botId = 1;
         String botName = "Yeti bot";
         Yeti_bot = new User(botId, botName, icon);
+
 
         chatView = findViewById(R.id.chat_view);
         chatView.setRightBubbleColor(ContextCompat.getColor(this, R.color.lightBlue500));
