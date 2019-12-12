@@ -2,7 +2,7 @@
 
 ## Sommaire
 * [Présentation](https://github.com/Nickeroro/CHESHIRE/wiki/Présentation)
-* [Squelette application](https://github.com/Nickeroro/CHESHIRE/wiki/Squelette-application)
+* [Application Android](https://github.com/Nickeroro/CHESHIRE/wiki/Application-android)
 * [Comparatif IA](https://github.com/Nickeroro/CHESHIRE/wiki/Comparatif-IA)
 * [Application Android](https://github.com/Nickeroro/CHESHIRE/wiki/Application-Android)
 
