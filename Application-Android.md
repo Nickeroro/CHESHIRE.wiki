@@ -229,3 +229,6 @@ public class LanguageConfig {
 ```
 
 ![](https://i.imgur.com/GMhYZIC.png)
+
+## Liens
+[ChatMessageView](https://github.com/bassaer/ChatMessageView) par basser.
