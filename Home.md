@@ -8,12 +8,13 @@
 
 - Faire un bot qui change d'humeur suivant le moment de la journée
 - Utiliser Wolfram alpha (API) 
-- Application pour découverte de ]l'ENSTA
+- Application pour découverte de l'ENSTA
 
 ## Bibliographie
 
 - **Comparatif de l'intelligence des iA :** https://blog.octo.com/comparatif-moteurs-chatbots/
 - **Synthèse vocale et reconnaissance vocale :** https://borntocode.fr/android-reconnaissance-vocale-et-synthese-vocale/
+- **NLP explications :** https://www.purenlp.com/faq/
 - **ALICE Bot :**  http://www.alicebot.org
 - **Pandora Bots :**  http://www.pandorabots.com
 - **AIML :**  http://www.alicebot.org/aiml.html
