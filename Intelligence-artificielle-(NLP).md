@@ -6,5 +6,10 @@ Tout d'abord nous avons choisis un NLP (Natural langage processing). [Comparatif
 # Fonctionnement
 ![](https://i.stack.imgur.com/DLg9z.png)
 
+# Implémentation 
+![](https://i.imgur.com/Ac5Tits.jpg)
+
+
+
 
 
