@@ -11,15 +11,15 @@ _- Chemin logique :_
 
 ![](https://i.imgur.com/Ac5Tits.jpg)
 
-**- Intents :**
+_- Intents :_
 
 ![](https://i.imgur.com/CEdFWGM.png)
 
-**- Entities :**
+_- Entities :_
 
 ![](https://i.imgur.com/62PzaQO.png)
 
-**- Smalltalk :**
+_- Smalltalk :_
 
 ![](https://i.imgur.com/syknXeS.png)
 
