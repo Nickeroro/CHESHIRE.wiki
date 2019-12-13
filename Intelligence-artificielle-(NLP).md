@@ -1,0 +1,1 @@
+[Comparatif IA](https://github.com/Nickeroro/CHESHIRE/wiki/Comparatif-IA)
