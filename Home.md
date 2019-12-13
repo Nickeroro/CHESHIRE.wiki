@@ -2,14 +2,11 @@
 
 ## Sommaire
 * [Présentation](https://github.com/Nickeroro/CHESHIRE/wiki/Présentation)
+* [Contexte](https://github.com/Nickeroro/CHESHIRE/wiki/Contexte)
+* [Planning](https://github.com/Nickeroro/CHESHIRE/wiki/Planning)
 * [Application Android](https://github.com/Nickeroro/CHESHIRE/wiki/Application-Android)
+* [Intelligence artificielle(NLP)](https://github.com/Nickeroro/CHESHIRE/wiki/Intelligence-artificielle-(NLP))
 * [Comparatif IA](https://github.com/Nickeroro/CHESHIRE/wiki/Comparatif-IA)
-
-## Idées pour le contexte 
-
-- Faire un bot qui change d'humeur suivant le moment de la journée
-- Utiliser Wolfram alpha (API) 
-- Application pour découverte de l'ENSTA
 
 ## Bibliographie
 
