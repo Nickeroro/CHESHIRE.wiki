@@ -1,5 +1,3 @@
-# Contexte
-
 Au départ, nous voulions mettre en place une application qui pourrait aider les étudiants par un système de calcul comme Wolfram aplha ou de remise d'anciens sujets tout en répondant avec l'humeur du chatbot changeante suivant le moment de la journée.
 
 Nous avons donc tourné notre application liée à l'ENSTA Bretagne. 
