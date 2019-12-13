@@ -5,7 +5,7 @@ Tout d'abord nous avons choisis un NLP (Natural langage processing).
 
 ![](https://image.slidesharecdn.com/160929botmeetup-160930075243/95/how-nlp-improves-bot-design-5-638.jpg?cb=1475222086)
 
-[Comparatif IA](https://github.com/Nickeroro/CHESHIRE/wiki/Comparatif-IA). Nous avons choisis Dialogflow. 
+Puis nous avons fait un [Comparatif des IA](https://github.com/Nickeroro/CHESHIRE/wiki/Comparatif-IA). Et nous avons choisis Dialogflow. 
 
 # Fonctionnement
 ![](https://i.stack.imgur.com/DLg9z.png)
