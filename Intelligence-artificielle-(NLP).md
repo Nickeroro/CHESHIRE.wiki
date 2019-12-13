@@ -11,7 +11,7 @@ Tout d'abord nous avons choisis un NLP (Natural langage processing). [Comparatif
 
 ![](https://i.imgur.com/CEdFWGM.png)
 
-
+![](https://i.imgur.com/62PzaQO.png)
 
 
 
