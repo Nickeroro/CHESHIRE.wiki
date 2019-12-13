@@ -11,3 +11,5 @@ Par la suite, peut-être que nous implémentrons différentes fonctionnalités m
 - Faire un bot qui change d'humeur suivant le moment de la journée
 - Utiliser Wolfram alpha (API) 
 - Application pour découverte de l'ENSTA
+
+[Suite](https://github.com/Nickeroro/CHESHIRE/wiki/Application-Android)
