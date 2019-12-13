@@ -1,4 +1,3 @@
-## Présentation
 ***
 ![](https://i.imgur.com/cRbgX0x.png)
 ***
