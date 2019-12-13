@@ -233,3 +233,5 @@ public class LanguageConfig {
 
 ## Liens
 [ChatMessageView](https://github.com/bassaer/ChatMessageView) par bassaer.
+
+[Suite](https://github.com/Nickeroro/CHESHIRE/wiki/Intelligence-artificielle-(NLP))
