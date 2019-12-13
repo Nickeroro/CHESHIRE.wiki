@@ -8,10 +8,13 @@ Tout d'abord nous avons choisis un NLP (Natural langage processing). [Comparatif
 
 # Implémentation 
 - Chemin logique : 
+
 ![](https://i.imgur.com/Ac5Tits.jpg)
 - Intents :
+
 ![](https://i.imgur.com/CEdFWGM.png)
 - Entities :
+
 ![](https://i.imgur.com/62PzaQO.png)
 
 
