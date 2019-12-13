@@ -13,3 +13,5 @@ Ensuite, nous avons fusionné les parties afin d'obtenir notre application fonct
 ![](https://i.imgur.com/Zbj3CZ2.png)
  
 Ce projet prend place dans notre module technique de systèmes embarqués à l'ENSTA Bretagne.
+
+[Suite](https://github.com/Nickeroro/CHESHIRE/wiki/Contexte)
