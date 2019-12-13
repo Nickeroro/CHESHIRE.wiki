@@ -6,3 +6,7 @@
 | Watson Conversation | IBM           | NLP     | Anglais, arabe, chinois, tchèque, néerlandais, français, allemand, italien, japonais, coréen, portugais (Br), espagnole | 10k /mois        |                                                              | Période d'essai 30 jours                                        Création longue                  Peu d'informations |
 | LEX                 | Amazon        | NLP     |                                                              | 10k /mois        |                                                              |                                                              |
 | Leon                | Auteur Github | NLP     |                                                              |                  | Local                                                        |                                                              |
+
+
+Wit.ai
+![](https://imgur.com/fyslCYU)
