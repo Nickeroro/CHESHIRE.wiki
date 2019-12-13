@@ -7,3 +7,9 @@ Nous avons donc tourné notre application liée à l'ENSTA Bretagne.
 Et quoi de mieux qu'une application générale informative sur tous les sujets que l'école peut offrir pour les candidats ou toutes les aides que l'ont peut avoir en étant étudiant. 
 
 Par la suite, peut-être que nous implémentrons différentes fonctionnalités mais pour le moment l'application répond à des questions sur certains thèmes liées à la découverte de l'école.
+
+## Idées pour le contexte 
+
+- Faire un bot qui change d'humeur suivant le moment de la journée
+- Utiliser Wolfram alpha (API) 
+- Application pour découverte de l'ENSTA
