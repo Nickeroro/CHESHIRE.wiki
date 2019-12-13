@@ -8,7 +8,7 @@
 | Leon                | Auteur Github | NLP     |                                                              |                  | Local                                                        |                                                              |
 
 
-** Wit.ai : **  **test**
+**Wit.ai :**  **test**
 
 
 ![](https://i.imgur.com/fyslCYU.png)
