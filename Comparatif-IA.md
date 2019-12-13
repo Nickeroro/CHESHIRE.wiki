@@ -9,4 +9,4 @@
 
 
 Wit.ai : 
-![](https://imgur.com/fyslCYU)
+![](https://i.imgur.com/fyslCYU.png)
