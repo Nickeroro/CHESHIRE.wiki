@@ -21,3 +21,4 @@
 - **AIML files :** https://goo.gl/kYuCc2
 - **JAR files :** https://goo.gl/O3bDA7
 - **Github project :** https://github.com/Hariofspades/ChatBot
+- **Hide ApiKey (from repositories) :** https://varunbarad.com/android/2018/02/01/hiding-api-keys-from-your-android-repository.html
