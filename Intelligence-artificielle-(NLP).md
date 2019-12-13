@@ -9,7 +9,7 @@ Tout d'abord nous avons choisis un NLP (Natural langage processing). [Comparatif
 # Implémentation 
 _- Chemin logique :_
 
-![](https://i.imgur.com/Ac5Tits.jpg)
+![](https://i.imgur.com/b574i1s.png)
 
 _- Intents :_
 
