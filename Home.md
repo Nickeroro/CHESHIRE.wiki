@@ -22,3 +22,4 @@
 - **JAR files :** https://goo.gl/O3bDA7
 - **Github project :** https://github.com/Hariofspades/ChatBot
 - **Hide ApiKey (from repositories) :** https://varunbarad.com/android/2018/02/01/hiding-api-keys-from-your-android-repository.html
+- **Chat UI exemple :* https://github.com/cometchat-pro-samples/android-java-chat-app
