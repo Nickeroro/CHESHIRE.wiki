@@ -27,5 +27,5 @@ Par la suite, peut-être que nous implémenterons différentes fonctionnalités 
 - Utiliser Wolfram alpha (API) 
 - Application pour découverte de l'ENSTA
 
-[Suite Vers Application Android](https://github.com/Nickeroro/CHESHIRE/wiki/Application-Android)
+
 [Suite](https://github.com/Nickeroro/CHESHIRE/wiki/Comparatif-IA)
