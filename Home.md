@@ -7,6 +7,7 @@
 * [Application Android](https://github.com/Nickeroro/CHESHIRE/wiki/Application-Android)
 * [Intelligence artificielle(NLP)](https://github.com/Nickeroro/CHESHIRE/wiki/Intelligence-artificielle-(NLP))
 * [Comparatif IA](https://github.com/Nickeroro/CHESHIRE/wiki/Comparatif-IA)
+* [Implémentation du model](https://github.com/Nickeroro/CHESHIRE/wiki/Implémentation-du-model)
 
 ## Bibliographie
 
