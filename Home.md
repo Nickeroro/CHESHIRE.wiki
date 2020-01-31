@@ -8,7 +8,7 @@
 * [Intelligence artificielle(NLP)](https://github.com/Nickeroro/CHESHIRE/wiki/Intelligence-artificielle-(NLP))
 * [Comparatif IA](https://github.com/Nickeroro/CHESHIRE/wiki/Comparatif-IA)
 * [Implémentation du modèle](https://github.com/Nickeroro/CHESHIRE/wiki/Implémentation-du-model)
-*[Boucles - Follow up intent](https://github.com/Nickeroro/CHESHIRE/wiki/Boucle---Follow-up-intent)
+* [Boucles - Follow up intent](https://github.com/Nickeroro/CHESHIRE/wiki/Boucle---Follow-up-intent)
 
 ## Bibliographie
 
