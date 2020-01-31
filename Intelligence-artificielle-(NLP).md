@@ -11,8 +11,6 @@ Puis nous avons fait un [Comparatif des IA](https://github.com/Nickeroro/CHESHIR
 
 
 # Fonctionnement
-![](https://i.stack.imgur.com/DLg9z.png)
-
 _Exemple d'invocation :_ 
 ![](https://cloud.google.com/dialogflow/docs/images/intent-match-forecast.svg)
 
