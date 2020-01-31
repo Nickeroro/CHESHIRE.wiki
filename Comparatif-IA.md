@@ -1,4 +1,5 @@
-Tout d'abord nous avons choisis de prendre un NLP (Natural langage processing). 
+Tout d'abord nous avons choisis de prendre un NLP (Natural langage processing) qui comprend (Natural langage understanding) et répond (Natural langage generation).
+
 Puis nous avons fait un comparatif des IA. 
 
 
