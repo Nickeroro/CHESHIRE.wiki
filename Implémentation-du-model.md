@@ -1,4 +1,3 @@
-# Implémentation 
 ## _Chemin logique :_
 
 ![](https://i.imgur.com/b574i1s.png)
