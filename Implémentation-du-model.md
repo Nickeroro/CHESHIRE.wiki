@@ -17,3 +17,5 @@
 ## _Liste d'Entities :_
 
 ![](https://i.imgur.com/ukXff10.png)
+
+[Suite](https://github.com/Nickeroro/CHESHIRE/wiki/Boucle---Follow-up-intent)
