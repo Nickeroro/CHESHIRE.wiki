@@ -1,3 +1,8 @@
+Tout d'abord nous avons choisis de prendre un NLP (Natural langage processing). 
+Puis nous avons fait un comparatif des IA. 
+
+
+
 | NOMS                | ENTREPRISE    | NLU/NLP | LANGUES                                                      | LIMITATIONS      | +                                                            | -                                                            |
 | ------------------- | ------------- | ------- | ------------------------------------------------------------ | ---------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Dialogflow          | Google        | NLP     | Francais, Anglais, Allemand, Néerlandais, Italien, Portugais, Espagnol, Brésilien, Russe, Ukrainien, Japonais, Coréen, Chinois | 180 requêtes/min | Beaucoup d'exemples déjà implémentés. Le NLP est ergonomique et fluide dans son utilisation |                                                              |
@@ -7,10 +12,12 @@
 | LEX                 | Amazon        | NLP     |                                                              | 10k /mois        |                                                              |                                                              |
 | Leon                | Auteur Github | NLP     |                                                              |                  | Local                                                        |                                                              |
 
-
 # **Wit.ai :**  
 
 
 ![](https://i.imgur.com/fyslCYU.png)
+
+
+Nous avons choisis Dialogflow. 
 
 [Suite](https://github.com/Nickeroro/CHESHIRE/wiki/Intelligence-artificielle-(NLP))
