@@ -13,4 +13,4 @@
 
 ![](https://i.imgur.com/fyslCYU.png)
 
-[Retour](https://github.com/Nickeroro/CHESHIRE/wiki/Intelligence-artificielle-(NLP))
+[Suite](https://github.com/Nickeroro/CHESHIRE/wiki/Intelligence-artificielle-(NLP))
