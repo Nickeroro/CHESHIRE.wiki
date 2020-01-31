@@ -10,12 +10,10 @@ Puis nous avons fait un [Comparatif des IA](https://github.com/Nickeroro/CHESHIR
 # Fonctionnement
 ![](https://i.stack.imgur.com/DLg9z.png)
 
+_Exemple d'invocation :_ 
 ![](https://cloud.google.com/dialogflow/docs/images/intent-match-forecast.svg)
 
-# Implémentation 
-_- Chemin logique :_
-
-![](https://i.imgur.com/b574i1s.png)
+![](https://cloud.google.com/dialogflow/docs/images/intent-match-respond-basic.svg)
 
 _- Intents :_
 
@@ -24,6 +22,11 @@ _- Intents :_
 _- Entities :_
 
 ![](https://i.imgur.com/62PzaQO.png)
+
+# Implémentation 
+_- Chemin logique :_
+
+![](https://i.imgur.com/b574i1s.png)
 
 _- Smalltalk :_
 
