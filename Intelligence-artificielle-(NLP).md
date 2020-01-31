@@ -23,3 +23,5 @@ _- Intents :_
 _- Entities :_
 
 ![](https://i.imgur.com/62PzaQO.png)
+
+[Suite](https://github.com/Nickeroro/CHESHIRE/wiki/Implémentation-du-modèle)
