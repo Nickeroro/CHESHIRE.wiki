@@ -1,8 +1,6 @@
 ## _Chemin logique :_
 
-![](https://i.imgur.com/b574i1s.png)
-
-![](https://i.imgur.com/HQLeIZe.png)
+![](https://i.imgur.com/Cpa9N3J.png)
 
 ## _Smalltalk :_
 
