@@ -7,7 +7,7 @@
 * [4) Intelligence artificielle(NLP)](https://github.com/Nickeroro/CHESHIRE/wiki/(4)-Intelligence-artificielle-(NLP))
 * [4.1) Comparatif IA](https://github.com/Nickeroro/CHESHIRE/wiki/(4.1)-Comparatif-IA)
 * [4.2) Implémentation du modèle](https://github.com/Nickeroro/CHESHIRE/wiki/(4.2)-Implémentation-du-modèle)
-* [4.3) Boucles _ Follow up intent](https://github.com/Nickeroro/CHESHIRE/wiki/(4.3)-Boucle---Follow-up-intent)
+* [4.3) Boucles _ Follow up intent](https://github.com/Nickeroro/CHESHIRE/wiki/(4.3)-Boucle-_-Follow-up-intent)
 * [4.4) Implémentation en anglais](https://github.com/Nickeroro/CHESHIRE/wiki/(4.4)-Implementation-en-anglais)
 * [5) Axes d'amélioration](https://github.com/Nickeroro/CHESHIRE/wiki/(5)-Axes-d'amélioration)
 * [6) Impressions](https://github.com/Nickeroro/CHESHIRE/wiki/(6)-Impressions)
