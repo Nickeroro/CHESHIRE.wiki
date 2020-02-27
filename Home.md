@@ -29,3 +29,4 @@
 - **Hide ApiKey (from repositories) :** https://varunbarad.com/android/2018/02/01/hiding-api-keys-from-your-android-repository.html
 - **Chat UI exemple :** https://github.com/cometchat-pro-samples/android-java-chat-app
 - **Get started with Dialogflow :** https://www.youtube.com/playlist?list=PLIivdWyY5sqK5SM34zbkitWLOV-b3V40B
+- **Documentation Dialogflow :** https://cloud.google.com/dialogflow/docs/
