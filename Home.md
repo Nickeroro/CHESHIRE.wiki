@@ -2,7 +2,7 @@
 
 ## Sommaire
 * [1) Présentation](https://github.com/Nickeroro/CHESHIRE/wiki/1:--Présentation)
-* [2) Contexte](https://github.com/Nickeroro/CHESHIRE/wiki/Contexte)
+* [2) Contexte](https://github.com/Nickeroro/CHESHIRE/wiki/(2)-Contexte)
 * [Planning](https://github.com/Nickeroro/CHESHIRE/wiki/Planning)
 * [3) Application Android](https://github.com/Nickeroro/CHESHIRE/wiki/Application-Android)
 * [4) Intelligence artificielle(NLP)](https://github.com/Nickeroro/CHESHIRE/wiki/Intelligence-artificielle-(NLP))
