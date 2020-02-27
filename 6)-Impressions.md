@@ -3,3 +3,5 @@
 Ce projet fût enrichissant au niveau de la gestion de projet mais également du sujet. En effet, il nous a permis de découvrir comment nous pouvions implémenter les NLP.
 
 Le point négatif du projet a été de découvrir que certaines fonctionnalités n'étaient pas accessibles en intégration directe via Dialogflow. Lorsque nous avons compris le principe, il y a une redondance d'utilisation qui amène à une perte d'intérêt. 
+
+En l'état, notre modèle n'est pas exportable vers un autre projet. 
