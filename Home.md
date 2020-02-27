@@ -1,17 +1,17 @@
 # Cheshire project
 
 ## Sommaire
-* [1) Présentation](https://github.com/Nickeroro/CHESHIRE/wiki/1:--Présentation)
+* [1) Présentation](https://github.com/Nickeroro/CHESHIRE/wiki/(1)--Présentation)
 * [2) Contexte](https://github.com/Nickeroro/CHESHIRE/wiki/(2)-Contexte)
 * [Planning](https://github.com/Nickeroro/CHESHIRE/wiki/Planning)
-* [3) Application Android](https://github.com/Nickeroro/CHESHIRE/wiki/Application-Android)
-* [4) Intelligence artificielle(NLP)](https://github.com/Nickeroro/CHESHIRE/wiki/Intelligence-artificielle-(NLP))
-* [4.1) Comparatif IA](https://github.com/Nickeroro/CHESHIRE/wiki/Comparatif-IA)
-* [4.2) Implémentation du modèle](https://github.com/Nickeroro/CHESHIRE/wiki/Implémentation-du-model)
-* [4.3) Boucles _ Follow up intent](https://github.com/Nickeroro/CHESHIRE/wiki/Boucle---Follow-up-intent)
-* [4.4) Implémentation en anglais](https://github.com/Nickeroro/CHESHIRE/wiki/4.4))
-* [5) Axes d'amélioration](https://github.com/Nickeroro/CHESHIRE/wiki/5))
-* [6) Impressions](https://github.com/Nickeroro/CHESHIRE/wiki/6))
+* [3) Application Android](https://github.com/Nickeroro/CHESHIRE/wiki/(3)-Application-Android)
+* [4) Intelligence artificielle(NLP)](https://github.com/Nickeroro/CHESHIRE/wiki/(4)-Intelligence-artificielle-(NLP))
+* [4.1) Comparatif IA](https://github.com/Nickeroro/CHESHIRE/wiki/(4.1)-Comparatif-IA)
+* [4.2) Implémentation du modèle](https://github.com/Nickeroro/CHESHIRE/wiki/(4.2)-Implémentation-du-model)
+* [4.3) Boucles _ Follow up intent](https://github.com/Nickeroro/CHESHIRE/wiki/(4.3)-Boucle---Follow-up-intent)
+* [4.4) Implémentation en anglais](https://github.com/Nickeroro/CHESHIRE/wiki/(4.4)-Implementation-en-anglais)
+* [5) Axes d'amélioration](https://github.com/Nickeroro/CHESHIRE/wiki/(5)-Axes-d'amélioration)
+* [6) Impressions](https://github.com/Nickeroro/CHESHIRE/wiki/(6)-Impressions)
 
 ## Bibliographie
 
