@@ -1,1 +1,0 @@
-![](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fwww.onestopenglish.com%2FPictures%2F620xany%2F6%2F3%2F1%2F12631_OSE-Impressions-620x200psd.jpg&f=1&nofb=1)
