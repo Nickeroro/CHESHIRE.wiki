@@ -5,3 +5,5 @@ Comme le réseau est exportable en .ZIP avec des fichiers .JSON, il serait inté
 Deuxième axe d'amélioration, passer par Android studio et changer l'affichage des liens. 
 
 ![](https://i.imgur.com/sZLJjee.jpg)
+
+Troisième axe d'amélioration, implémenter par android app des bulles de réponses rapides. 
